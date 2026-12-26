@@ -14,6 +14,6 @@ Five scouts keep reporting which route is open. Halfway through, the route chang
 **[What should an AI reviewer hand to a decision maker?](https://guyhachmon.com/writing/dont-clone-your-coworkers/)**  
 A fictional migration proposal shows why it matters whether a reviewer found evidence, inferred a risk or actually had authority to approve a change.
 
-[Use the review worksheet](https://github.com/guyhachmon/field-notes/blob/main/essays/dont-clone-your-coworkers/AI-Pre-Review.md)
+[Agentic review team](https://github.com/guyhachmon/agentic-review-team) checks a plan against the documents behind it. [See how it works](https://guyhachmon.com/tools/agentic-review-team/) in a case where three reports all cite the same test.
 
 [Website](https://guyhachmon.com/) · [LinkedIn](https://www.linkedin.com/in/guy-hachmon/) · [ORCID](https://orcid.org/0009-0001-4206-9415) · [Speaking and collaboration](https://guyhachmon.com/contact/)
